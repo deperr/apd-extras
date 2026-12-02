@@ -1,0 +1,4 @@
+---
+
+- name: Run device configuration backups
+  ansible.builtin.include_tasks: backup_devices.yml
